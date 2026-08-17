@@ -10,7 +10,7 @@ from greet import greet
 print(greet("World"))
 ```
 
-This function is a seperate module that returns a greeting string.
+This function is a separate module that returns a greeting string.
 
 ## Tests
 
